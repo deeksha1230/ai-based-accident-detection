@@ -1,0 +1,6 @@
+{
+  "name": "Watchline",
+  "description": "AI-powered accident detection console for analyzing traffic images, video footage, and live camera feeds with structured incident reports and bounding-box overlays.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
